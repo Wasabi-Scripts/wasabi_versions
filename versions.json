@@ -149,6 +149,10 @@
   {
     "script": "wasabi_pacificrobbery",
     "version": "1.0.7"
+  },
+  {
+    "script": "wasabi_robberycreator",
+    "version": "1.0.1"
   }
 
   
